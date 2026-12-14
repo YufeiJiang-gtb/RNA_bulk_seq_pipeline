@@ -1,0 +1,196 @@
+SUMMARISING RUN PARAMETERS
+=========================
+Input filename: wt2_R1.fq.gz
+Trimming mode: paired-end
+Trim Galore version: 2.7.0
+Quality Phred score cutoff: 25
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (user-specified or auto-detected)
+Maximum trimming error rate: 0.1
+Minimum required adapter overlap (stringency): 4 bp
+Minimum required sequence length for both reads before a sequence pair gets removed: 20 bp
+Poly-G trimming enabled: removing poly-G tails from 3' end of both R1 and R2 (2-colour sequencer artifact)
+Output file will be GZIP compressed
+
+
+Trim Galore 2.7.0 — adapter trimming built in
+This is cutadapt 4.0 (compatible; for MultiQC backwards compatibility)
+Command line parameters: -j 1 -e 0.1 -q 25 -O 4 -a AGATCGGAAGAGC wt2_R1.fq.gz
+Processing reads on 1 core in single-end mode ...
+
+=== Summary ===
+
+Total reads processed:           23,163,129
+Reads with adapters:                629,080 (2.7%)
+Reads written (passing filters): 23,163,129 (100.0%)
+
+Total basepairs processed:   3,474,469,350 bp
+Quality-trimmed:               14,823,568 bp (0.4%)
+Total written (filtered):    3,444,052,149 bp (99.1%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 629080 times.
+
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+4	112561	90481.0	0	112561
+5	35861	22620.2	0	35861
+6	15602	5655.1	0	15602
+7	14149	1413.8	0	14149
+8	13539	353.4	0	13539
+9	13710	88.4	0	13710
+10	13231	22.1	1	13231
+11	12742	5.5	1	12742
+12	12222	1.4	1	12222
+13	11882	0.3	1	11882
+14	12189	0.3	1	12189
+15	11445	0.3	1	11445
+16	11900	0.3	1	11900
+17	12283	0.3	1	12283
+18	11067	0.3	1	11067
+19	9688	0.3	1	9688
+20	10462	0.3	1	10462
+21	10002	0.3	1	10002
+22	9732	0.3	1	9732
+23	10752	0.3	1	10752
+24	9832	0.3	1	9832
+25	9480	0.3	1	9480
+26	9128	0.3	1	9128
+27	8915	0.3	1	8915
+28	8992	0.3	1	8992
+29	8629	0.3	1	8629
+30	8230	0.3	1	8230
+31	7451	0.3	1	7451
+32	8090	0.3	1	8090
+33	7238	0.3	1	7238
+34	8088	0.3	1	8088
+35	7806	0.3	1	7806
+36	6754	0.3	1	6754
+37	6929	0.3	1	6929
+38	6648	0.3	1	6648
+39	6368	0.3	1	6368
+40	6034	0.3	1	6034
+41	5812	0.3	1	5812
+42	6161	0.3	1	6161
+43	6823	0.3	1	6823
+44	5909	0.3	1	5909
+45	15646	0.3	1	15646
+46	2393	0.3	1	2393
+47	3340	0.3	1	3340
+48	10552	0.3	1	10552
+49	5251	0.3	1	5251
+50	1961	0.3	1	1961
+51	4576	0.3	1	4576
+52	4409	0.3	1	4409
+53	1931	0.3	1	1931
+54	3035	0.3	1	3035
+55	7315	0.3	1	7315
+56	2533	0.3	1	2533
+57	3616	0.3	1	3616
+58	1653	0.3	1	1653
+59	2327	0.3	1	2327
+60	1003	0.3	1	1003
+61	512	0.3	1	512
+62	1772	0.3	1	1772
+63	1676	0.3	1	1676
+64	616	0.3	1	616
+65	676	0.3	1	676
+66	1944	0.3	1	1944
+67	385	0.3	1	385
+68	617	0.3	1	617
+69	796	0.3	1	796
+70	299	0.3	1	299
+71	130	0.3	1	130
+72	149	0.3	1	149
+73	312	0.3	1	312
+74	450	0.3	1	450
+75	708	0.3	1	708
+76	1010	0.3	1	1010
+77	713	0.3	1	713
+78	954	0.3	1	954
+79	740	0.3	1	740
+80	726	0.3	1	726
+81	921	0.3	1	921
+82	605	0.3	1	605
+83	531	0.3	1	531
+84	453	0.3	1	453
+85	488	0.3	1	488
+86	421	0.3	1	421
+87	350	0.3	1	350
+88	347	0.3	1	347
+89	425	0.3	1	425
+90	303	0.3	1	303
+91	335	0.3	1	335
+92	306	0.3	1	306
+93	255	0.3	1	255
+94	275	0.3	1	275
+95	289	0.3	1	289
+96	652	0.3	1	652
+97	222	0.3	1	222
+98	191	0.3	1	191
+99	150	0.3	1	150
+100	194	0.3	1	194
+101	162	0.3	1	162
+102	161	0.3	1	161
+103	121	0.3	1	121
+104	133	0.3	1	133
+105	116	0.3	1	116
+106	143	0.3	1	143
+107	201	0.3	1	201
+108	174	0.3	1	174
+109	257	0.3	1	257
+110	241	0.3	1	241
+111	128	0.3	1	128
+112	101	0.3	1	101
+113	82	0.3	1	82
+114	112	0.3	1	112
+115	133	0.3	1	133
+116	244	0.3	1	244
+117	365	0.3	1	365
+118	336	0.3	1	336
+119	53	0.3	1	53
+120	91	0.3	1	91
+121	353	0.3	1	353
+122	79	0.3	1	79
+123	69	0.3	1	69
+124	62	0.3	1	62
+125	72	0.3	1	72
+126	98	0.3	1	98
+127	65	0.3	1	65
+128	65	0.3	1	65
+129	66	0.3	1	66
+130	62	0.3	1	62
+131	63	0.3	1	63
+132	84	0.3	1	84
+133	106	0.3	1	106
+134	76	0.3	1	76
+135	259	0.3	1	259
+136	68	0.3	1	68
+137	47	0.3	1	47
+138	129	0.3	1	129
+139	111	0.3	1	111
+140	207	0.3	1	207
+141	1698	0.3	1	1698
+142	521	0.3	1	521
+143	214	0.3	1	214
+144	54	0.3	1	54
+145	113	0.3	1	113
+146	46	0.3	1	46
+147	383	0.3	1	383
+148	98	0.3	1	98
+149	149	0.3	1	149
+150	1534	0.3	1	1534
+
+
+RUN STATISTICS FOR INPUT FILE: wt2_R1.fq.gz
+=============================================
+23163129 sequences processed in total
+Sequences removed because they became shorter than the length cutoff of 20 bp:	49965 (0.2%)
+Sequences removed because they were longer than the upper length cutoff:	0 (0.0%)
+Sequences removed because of too many N bases:	0 (0.0%)
+Reads with poly-G/C trimmed:	634810 (2.7%); 3,774,878 bp removed
+

@@ -1,0 +1,42 @@
+
+Trim Galore v2.7.0
+unknown — linux/x86_64 — built 2026-11-29T18:53:52Z
+==================================================
+
+Using 8 worker threads (parallel trim + compress)
+Adapter: Illumina (AGATCGGAAGAGC)
+
+Scanning for poly-G content...
+Poly-G trimming: ENABLED (auto-detected). 2144 of 1000000 reads (0.21%) have poly-G tails (>=10bp) — consistent with 2-colour chemistry (NovaSeq/NextSeq). To disable: --no_poly_g
+Trimming (paired-end):
+  R1: rawdata/CRA005193/ko3/ko3_R1.fq.gz
+  R2: rawdata/CRA005193/ko3/ko3_R2.fq.gz
+  Output R1: 02_trimReads/CRA005193/ko3/ko3_R1_val_1.fq.gz
+  Output R2: 02_trimReads/CRA005193/ko3/ko3_R2_val_2.fq.gz
+
+=== Summary (Read 1) ===
+
+Total reads processed:             18861700
+Reads with adapters:                 668182 (3.5%)
+
+=== Summary (Read 2) ===
+
+Total reads processed:             18861700
+Reads with adapters:                 669334 (3.5%)
+R1 reads with poly-G trimmed:        526177 (2.8%)
+  R1 poly-G bases removed:          3346596
+R2 reads with poly-G trimmed:        540676 (2.9%)
+  R2 poly-G bases removed:          5448279
+
+=== Paired-end validation ===
+
+Pairs analyzed:                    18861700
+Pairs removed:                        42954 (0.2%)
+Report: 02_trimReads/CRA005193/ko3/ko3_R1.fq.gz_trimming_report.txt
+JSON report: 02_trimReads/CRA005193/ko3/ko3_R1.fq.gz_trimming_report.json
+Report: 02_trimReads/CRA005193/ko3/ko3_R2.fq.gz_trimming_report.txt
+JSON report: 02_trimReads/CRA005193/ko3/ko3_R2.fq.gz_trimming_report.json
+
+Running FastQC on 02_trimReads/CRA005193/ko3/ko3_R1_val_1.fq.gz
+
+Running FastQC on 02_trimReads/CRA005193/ko3/ko3_R2_val_2.fq.gz
