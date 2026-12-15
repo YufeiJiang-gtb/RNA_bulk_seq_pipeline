@@ -1,0 +1,10 @@
+	/home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2 --genomeDir ref_genome/gencode_m39/star_index/ --sjdbGTFfile ref_genome/gencode_m39/gencode.vM39.annotation.gtf --runThreadN 12 --outFileNamePrefix 03_alignment/CRA005193/ko2/ko2 --readFilesCommand zcat --readFilesIn 02_trimReads/CRA005193/ko2/ko2_R1_val_1.fq.gz 02_trimReads/CRA005193/ko2/ko2_R2_val_2.fq.gz --outSAMtype BAM SortedByCoordinate --outReadsUnmapped Fastx
+	STAR version: 2.7.11b   compiled: 2026-10-25T19:30:01+0000 :/opt/conda/conda-bld/star_1792956403651/work/source
+Dec 09 05:41:24 ..... started STAR run
+Dec 09 05:41:24 ..... loading genome
+Dec 09 05:41:40 ..... processing annotations GTF
+Dec 09 05:42:04 ..... inserting junctions into the genome indices
+Dec 09 05:43:17 ..... started mapping
+Dec 09 05:46:14 ..... finished mapping
+Dec 09 05:46:17 ..... started sorting BAM
+Dec 09 05:46:32 ..... finished successfully

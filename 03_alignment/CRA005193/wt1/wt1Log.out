@@ -1,0 +1,309 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2026-10-25T19:30:01+0000 :/opt/conda/conda-bld/star_1792956403651/work/source
+##### Command Line:
+/home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2 --genomeDir ref_genome/gencode_m39/star_index/ --sjdbGTFfile ref_genome/gencode_m39/gencode.vM39.annotation.gtf --runThreadN 12 --outFileNamePrefix 03_alignment/CRA005193/wt1/wt1 --readFilesCommand zcat --readFilesIn 02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz 02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz --outSAMtype BAM SortedByCoordinate --outReadsUnmapped Fastx
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 03_alignment/CRA005193/wt1/wt1
+###### All USER parameters from Command Line:
+genomeDir                     ref_genome/gencode_m39/star_index/     ~RE-DEFINED
+sjdbGTFfile                   ref_genome/gencode_m39/gencode.vM39.annotation.gtf     ~RE-DEFINED
+runThreadN                    12     ~RE-DEFINED
+outFileNamePrefix             03_alignment/CRA005193/wt1/wt1     ~RE-DEFINED
+readFilesCommand              zcat        ~RE-DEFINED
+readFilesIn                   02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz   02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz        ~RE-DEFINED
+outSAMtype                    BAM   SortedByCoordinate        ~RE-DEFINED
+outReadsUnmapped              Fastx     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        12
+genomeDir                         ref_genome/gencode_m39/star_index/
+readFilesIn                       02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz   02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz   
+readFilesCommand                  zcat   
+outFileNamePrefix                 03_alignment/CRA005193/wt1/wt1
+outReadsUnmapped                  Fastx
+outSAMtype                        BAM   SortedByCoordinate   
+sjdbGTFfile                       ref_genome/gencode_m39/gencode.vM39.annotation.gtf
+
+-------------------------------
+##### Final effective command line:
+/home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2   --runThreadN 12   --genomeDir ref_genome/gencode_m39/star_index/   --readFilesIn 02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz   02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz      --readFilesCommand zcat      --outFileNamePrefix 03_alignment/CRA005193/wt1/wt1   --outReadsUnmapped Fastx   --outSAMtype BAM   SortedByCoordinate      --sjdbGTFfile ref_genome/gencode_m39/gencode.vM39.annotation.gtf
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-rw-r-- 1 s502025300013 s502025300013 1696317195 Dec  4 02:50 02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz
+
+   readsCommandsFile:
+exec > "03_alignment/CRA005193/wt1/wt1_STARtmp/tmp.fifo.read1"
+echo FILE 0
+zcat      "02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz"
+
+
+   Input read files for mate 2 :
+-rw-rw-r-- 1 s502025300013 s502025300013 1789333635 Dec  4 02:50 02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz
+
+   readsCommandsFile:
+exec > "03_alignment/CRA005193/wt1/wt1_STARtmp/tmp.fifo.read2"
+echo FILE 0
+zcat      "02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz"
+
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+WARNING: --limitBAMsortRAM=0, will use genome size as RAM limit for BAM sorting
+Finished loading and checking parameters
+Reading genome generation parameters:
+### /home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 12   --genomeDir ref_genome/star_index   --genomeFastaFiles ref_genome/GRCm39.primary_assembly.genome.fa      --sjdbGTFfile ref_genome/gencode.vM39.annotation.gtf   --sjdbOverhang 149
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              ref_genome/GRCm39.primary_assembly.genome.fa        ~RE-DEFINED
+genomeSAindexNbases           14     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  149     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   ref_genome/gencode.vM39.annotation.gtf     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               2906593059   23283939809        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 61
+1	chr1	195154279	0
+2	chr2	181755017	195297280
+3	chr3	159745316	377225216
+4	chr4	156860686	537133056
+5	chr5	151758149	694157312
+6	chr6	149588044	845938688
+7	chr7	144995196	995622912
+8	chr8	130127694	1140850688
+9	chr9	124359700	1271136256
+10	chr10	130530862	1395654656
+11	chr11	121973369	1526202368
+12	chr12	120092757	1648361472
+13	chr13	120883175	1768685568
+14	chr14	125139656	1889796096
+15	chr15	104073951	2015100928
+16	chr16	98008968	2119434240
+17	chr17	95294699	2217476096
+18	chr18	90720763	2312896512
+19	chr19	61420004	2403860480
+20	chrX	169476592	2465464320
+21	chrY	91455967	2635071488
+22	chrM	16299	2726559744
+23	GL456210.1	169725	2726821888
+24	GL456211.1	241735	2727084032
+25	GL456212.1	153618	2727346176
+26	GL456219.1	175968	2727608320
+27	GL456221.1	206961	2727870464
+28	GL456233.2	559103	2728132608
+29	GL456239.1	40056	2728919040
+30	GL456354.1	195993	2729181184
+31	GL456359.1	22974	2729443328
+32	GL456360.1	31704	2729705472
+33	GL456366.1	47073	2729967616
+34	GL456367.1	42057	2730229760
+35	GL456368.1	20208	2730491904
+36	GL456370.1	26764	2730754048
+37	GL456372.1	28664	2731016192
+38	GL456378.1	31602	2731278336
+39	GL456379.1	72385	2731540480
+40	GL456381.1	25871	2731802624
+41	GL456382.1	23158	2732064768
+42	GL456383.1	38659	2732326912
+43	GL456385.1	35240	2732589056
+44	GL456387.1	24685	2732851200
+45	GL456389.1	28772	2733113344
+46	GL456390.1	24668	2733375488
+47	GL456392.1	23629	2733637632
+48	GL456394.1	24323	2733899776
+49	GL456396.1	21240	2734161920
+50	JH584295.1	1976	2734424064
+51	JH584296.1	199368	2734686208
+52	JH584297.1	205776	2734948352
+53	JH584298.1	184189	2735210496
+54	JH584299.1	953012	2735472640
+55	JH584300.1	182347	2736521216
+56	JH584301.1	259875	2736783360
+57	JH584302.1	155838	2737045504
+58	JH584303.1	158099	2737307648
+59	JH584304.1	114452	2737569792
+60	MU069434.1	8412	2737831936
+61	MU069435.1	31129	2738094080
+--sjdbOverhang = 149 taken from the generated genome
+Started loading the genome: Wed Dec  9 05:51:01 2026
+
+Genome: size given as a parameter = 2906593059
+SA: size given as a parameter = 23283939809
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=14  nSAi=357913940
+nGenome=2906593059;  nSAbyte=23283939809
+GstrandBit=32   SA number of indices=5644591468
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 2906593059 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 2906593059 bytes
+SA file size: 23283939809 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 23283939809 bytes
+Loading SAindex ... done: 1565873619 bytes
+Finished loading the genome: Wed Dec  9 05:51:15 2026
+
+Processing splice junctions database sjdbN=562665,   pGe.sjdbOverhang=149 
+alignIntronMax=alignMatesGapMax=0, the max intron size will be approximately determined by (2^winBinNbits)*winAnchorDistNbins=589824
+Dec 09 05:51:16   Loaded database junctions from the generated genome ref_genome/gencode_m39/star_index//sjdbList.out.tab: 562665 total junctions
+
+Dec 09 05:51:16 ..... processing annotations GTF
+Processing pGe.sjdbGTFfile=ref_genome/gencode_m39/gencode.vM39.annotation.gtf, found:
+		481871 transcripts
+		3762773 exons (non-collapsed)
+		562718 collapsed junctions
+Total junctions: 1125383
+Dec 09 05:51:39 ..... finished GTF processing
+
+WARNING: long repeat for junction # 163290 : chr5 112922393 112922883; left shift = 255; right shift = 69
+WARNING: long repeat for junction # 168147 : chr5 123328298 123329023; left shift = 255; right shift = 19
+WARNING: long repeat for junction # 185657 : chr6 48731569 48732130; left shift = 81; right shift = 255
+WARNING: long repeat for junction # 244735 : chr7 141361933 141364041; left shift = 255; right shift = 255
+WARNING: long repeat for junction # 401172 : chr13 36192501 36373186; left shift = 255; right shift = 29
+WARNING: long repeat for junction # 418311 : chr13 119631671 120070727; left shift = 36; right shift = 255
+WARNING: long repeat for junction # 451505 : chr15 75976552 75988902; left shift = 0; right shift = 255
+WARNING: long repeat for junction # 725978 : chr5 112922393 112922883; left shift = 255; right shift = 69
+WARNING: long repeat for junction # 730835 : chr5 123328298 123329023; left shift = 255; right shift = 19
+WARNING: long repeat for junction # 748348 : chr6 48731569 48732130; left shift = 81; right shift = 255
+WARNING: long repeat for junction # 807430 : chr7 141361933 141364041; left shift = 255; right shift = 255
+WARNING: long repeat for junction # 963880 : chr13 36192501 36373186; left shift = 255; right shift = 29
+WARNING: long repeat for junction # 981020 : chr13 119631671 120070727; left shift = 36; right shift = 255
+WARNING: long repeat for junction # 1014215 : chr15 75976552 75988902; left shift = 0; right shift = 255
+Dec 09 05:51:40   Finished preparing junctions
+Dec 09 05:51:40 ..... inserting junctions into the genome indices
+Dec 09 05:51:41   Finished SA search: number of new junctions=0, old junctions=562665
+Dec 09 05:51:42   Finished sorting SA indicesL nInd=0
+Genome size with junctions=2906593059  2738356224   168236835
+GstrandBit1=32   GstrandBit=32
+Dec 09 05:52:45   Finished inserting junction indices
+Dec 09 05:52:49   Finished SAi
+Dec 09 05:52:49 ..... finished inserting junctions into genome
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread0 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread0 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread1 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread1 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread2 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread2 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread3 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread3 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread4 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread4 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread5 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread5 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread6 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread6 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread7 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread7 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread8 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread8 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread9 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread9 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread10 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread10 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate0.thread11 ... ok
+Opening the file: 03_alignment/CRA005193/wt1/wt1_STARtmp//Unmapped.out.mate1.thread11 ... ok
+Created thread # 1
+Created thread # 2
+Created thread # 3
+Created thread # 4
+Created thread # 5
+Starting to map file # 0
+mate 1:   02_trimReads/CRA005193/wt1/wt1_R1_val_1.fq.gz
+mate 2:   02_trimReads/CRA005193/wt1/wt1_R2_val_2.fq.gz
+Created thread # 6
+Created thread # 7
+Created thread # 8
+Created thread # 9
+Created thread # 10
+Created thread # 11
+BAM sorting: 148035 mapped reads
+BAM sorting bins genomic start loci:
+1	0	24654834
+2	0	87749055
+3	0	160802066
+4	1	25819081
+5	1	83709613
+6	1	136597985
+7	1	174172113
+8	2	68898085
+9	2	123121182
+10	3	62340945
+11	3	132825702
+12	3	155637956
+13	4	73226120
+14	4	123668762
+15	5	29870702
+16	5	91734313
+17	5	125106882
+18	6	24773483
+19	6	67878370
+20	6	122792664
+21	7	23025255
+22	7	85682913
+23	8	7211382
+24	8	59234753
+25	8	102503520
+26	9	8598964
+27	9	79545623
+28	9	127062475
+29	10	49570805
+30	10	69689404
+31	10	94910296
+32	10	115499308
+33	11	55536599
+34	11	109534030
+35	12	55395840
+36	13	21890534
+37	13	66209195
+38	14	66802079
+39	14	98418198
+40	15	32238729
+41	16	24383327
+42	16	47221697
+43	17	33570205
+44	18	4883495
+45	18	42022400
+46	19	73075171
+47	21	3165
+48	21	7881
+Thread #10 end of input stream, nextChar=-1
+Completed: thread #11
+Completed: thread #5
+Completed: thread #10
+Completed: thread #2
+Completed: thread #1
+Completed: thread #7
+Completed: thread #9
+Completed: thread #4
+Completed: thread #3
+Completed: thread #8
+Completed: thread #6
+Completed: thread #0
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+Joined thread # 4
+Joined thread # 5
+Joined thread # 6
+Joined thread # 7
+Joined thread # 8
+Joined thread # 9
+Joined thread # 10
+Joined thread # 11
+Dec 09 05:55:32 ..... finished mapping
+RAM after mapping:
+VmPeak:	38478540 kB; VmSize:	34043104 kB; VmHWM:	36209108 kB; VmRSS:	32351884 kB; 
+RAM after freeing genome index memory:
+VmPeak:	38478540 kB; VmSize:	 4236304 kB; VmHWM:	36209108 kB; VmRSS:	 2837076 kB; 
+Dec 09 05:55:35 ..... started sorting BAM
+Max memory needed for sorting = 338212901
+ALL DONE!
