@@ -1,0 +1,19 @@
+### /home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 12   --genomeDir ref_genome/star_index   --genomeFastaFiles ref_genome/GRCm39.primary_assembly.genome.fa      --sjdbGTFfile ref_genome/gencode.vM39.annotation.gtf   --sjdbOverhang 149
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	ref_genome/GRCm39.primary_assembly.genome.fa 
+genomeSAindexNbases	14
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	149
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	ref_genome/gencode.vM39.annotation.gtf
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	2906593059 23283939809

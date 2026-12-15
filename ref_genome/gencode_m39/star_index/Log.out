@@ -1,0 +1,239 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2026-10-25T19:30:01+0000 :/opt/conda/conda-bld/star_1792956403651/work/source
+##### Command Line:
+/home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2 --runThreadN 12 --runMode genomeGenerate --genomeDir ref_genome/star_index --genomeFastaFiles ref_genome/GRCm39.primary_assembly.genome.fa --sjdbGTFfile ref_genome/gencode.vM39.annotation.gtf --sjdbOverhang 149
+##### Initial USER parameters from Command Line:
+###### All USER parameters from Command Line:
+runThreadN                    12     ~RE-DEFINED
+runMode                       genomeGenerate        ~RE-DEFINED
+genomeDir                     ref_genome/star_index     ~RE-DEFINED
+genomeFastaFiles              ref_genome/GRCm39.primary_assembly.genome.fa        ~RE-DEFINED
+sjdbGTFfile                   ref_genome/gencode.vM39.annotation.gtf     ~RE-DEFINED
+sjdbOverhang                  149     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           genomeGenerate   
+runThreadN                        12
+genomeDir                         ref_genome/star_index
+genomeFastaFiles                  ref_genome/GRCm39.primary_assembly.genome.fa   
+sjdbGTFfile                       ref_genome/gencode.vM39.annotation.gtf
+sjdbOverhang                      149
+
+-------------------------------
+##### Final effective command line:
+/home/s502025300013/miniconda3/envs/singler/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 12   --genomeDir ref_genome/star_index   --genomeFastaFiles ref_genome/GRCm39.primary_assembly.genome.fa      --sjdbGTFfile ref_genome/gencode.vM39.annotation.gtf   --sjdbOverhang 149
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+--genomeDir directory exists and will be overwritten: ref_genome/star_index/
+Dec 04 02:14:23 ... starting to generate Genome files
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 0  "chr1" chrStart: 0
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 1  "chr2" chrStart: 195297280
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 2  "chr3" chrStart: 377225216
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 3  "chr4" chrStart: 537133056
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 4  "chr5" chrStart: 694157312
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 5  "chr6" chrStart: 845938688
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 6  "chr7" chrStart: 995622912
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 7  "chr8" chrStart: 1140850688
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 8  "chr9" chrStart: 1271136256
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 9  "chr10" chrStart: 1395654656
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 10  "chr11" chrStart: 1526202368
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 11  "chr12" chrStart: 1648361472
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 12  "chr13" chrStart: 1768685568
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 13  "chr14" chrStart: 1889796096
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 14  "chr15" chrStart: 2015100928
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 15  "chr16" chrStart: 2119434240
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 16  "chr17" chrStart: 2217476096
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 17  "chr18" chrStart: 2312896512
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 18  "chr19" chrStart: 2403860480
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 19  "chrX" chrStart: 2465464320
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 20  "chrY" chrStart: 2635071488
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 21  "chrM" chrStart: 2726559744
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 22  "GL456210.1" chrStart: 2726821888
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 23  "GL456211.1" chrStart: 2727084032
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 24  "GL456212.1" chrStart: 2727346176
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 25  "GL456219.1" chrStart: 2727608320
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 26  "GL456221.1" chrStart: 2727870464
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 27  "GL456233.2" chrStart: 2728132608
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 28  "GL456239.1" chrStart: 2728919040
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 29  "GL456354.1" chrStart: 2729181184
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 30  "GL456359.1" chrStart: 2729443328
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 31  "GL456360.1" chrStart: 2729705472
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 32  "GL456366.1" chrStart: 2729967616
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 33  "GL456367.1" chrStart: 2730229760
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 34  "GL456368.1" chrStart: 2730491904
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 35  "GL456370.1" chrStart: 2730754048
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 36  "GL456372.1" chrStart: 2731016192
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 37  "GL456378.1" chrStart: 2731278336
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 38  "GL456379.1" chrStart: 2731540480
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 39  "GL456381.1" chrStart: 2731802624
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 40  "GL456382.1" chrStart: 2732064768
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 41  "GL456383.1" chrStart: 2732326912
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 42  "GL456385.1" chrStart: 2732589056
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 43  "GL456387.1" chrStart: 2732851200
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 44  "GL456389.1" chrStart: 2733113344
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 45  "GL456390.1" chrStart: 2733375488
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 46  "GL456392.1" chrStart: 2733637632
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 47  "GL456394.1" chrStart: 2733899776
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 48  "GL456396.1" chrStart: 2734161920
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 49  "JH584295.1" chrStart: 2734424064
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 50  "JH584296.1" chrStart: 2734686208
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 51  "JH584297.1" chrStart: 2734948352
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 52  "JH584298.1" chrStart: 2735210496
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 53  "JH584299.1" chrStart: 2735472640
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 54  "JH584300.1" chrStart: 2736521216
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 55  "JH584301.1" chrStart: 2736783360
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 56  "JH584302.1" chrStart: 2737045504
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 57  "JH584303.1" chrStart: 2737307648
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 58  "JH584304.1" chrStart: 2737569792
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 59  "MU069434.1" chrStart: 2737831936
+ref_genome/GRCm39.primary_assembly.genome.fa : chr # 60  "MU069435.1" chrStart: 2738094080
+Chromosome sequence lengths: 
+chr1	195154279
+chr2	181755017
+chr3	159745316
+chr4	156860686
+chr5	151758149
+chr6	149588044
+chr7	144995196
+chr8	130127694
+chr9	124359700
+chr10	130530862
+chr11	121973369
+chr12	120092757
+chr13	120883175
+chr14	125139656
+chr15	104073951
+chr16	98008968
+chr17	95294699
+chr18	90720763
+chr19	61420004
+chrX	169476592
+chrY	91455967
+chrM	16299
+GL456210.1	169725
+GL456211.1	241735
+GL456212.1	153618
+GL456219.1	175968
+GL456221.1	206961
+GL456233.2	559103
+GL456239.1	40056
+GL456354.1	195993
+GL456359.1	22974
+GL456360.1	31704
+GL456366.1	47073
+GL456367.1	42057
+GL456368.1	20208
+GL456370.1	26764
+GL456372.1	28664
+GL456378.1	31602
+GL456379.1	72385
+GL456381.1	25871
+GL456382.1	23158
+GL456383.1	38659
+GL456385.1	35240
+GL456387.1	24685
+GL456389.1	28772
+GL456390.1	24668
+GL456392.1	23629
+GL456394.1	24323
+GL456396.1	21240
+JH584295.1	1976
+JH584296.1	199368
+JH584297.1	205776
+JH584298.1	184189
+JH584299.1	953012
+JH584300.1	182347
+JH584301.1	259875
+JH584302.1	155838
+JH584303.1	158099
+JH584304.1	114452
+MU069434.1	8412
+MU069435.1	31129
+Genome sequence total length = 2728222451
+Genome size with padding = 2738356224
+Dec 04 02:14:54 ..... processing annotations GTF
+Processing pGe.sjdbGTFfile=ref_genome/gencode.vM39.annotation.gtf, found:
+		481871 transcripts
+		3762773 exons (non-collapsed)
+		562718 collapsed junctions
+Total junctions: 562718
+Dec 04 02:15:17 ..... finished GTF processing
+
+Estimated genome size with padding and SJs: total=genome+SJ=3037356224 = 2738356224 + 299000000
+GstrandBit=32
+Number of SA indices: 5309243566
+Dec 04 02:15:21 ... starting to sort Suffix Array. This may take a long time...
+Number of chunks: 37;   chunks size limit: 1276164360 bytes
+Dec 04 02:15:30 ... sorting Suffix Array chunks and saving them to disk...
+Writing 1061012928 bytes into ref_genome/star_index//SA_0 ; empty space on disk = 25834749755392 bytes ... done
+Writing 995464584 bytes into ref_genome/star_index//SA_1 ; empty space on disk = 25833688612864 bytes ... done
+Writing 1081153864 bytes into ref_genome/star_index//SA_5 ; empty space on disk = 25832693141504 bytes ... done
+Writing 1183725960 bytes into ref_genome/star_index//SA_9 ; empty space on disk = 25831611985920 bytes ... done
+Writing 1169351168 bytes into ref_genome/star_index//SA_2 ; empty space on disk = 25830428258304 bytes ...Writing 1260216160 bytes into ref_genome/star_index//SA_7 ; empty space on disk = 25829897084928 bytes ... done
+ done
+Writing 1124713120 bytes into ref_genome/star_index//SA_6 ; empty space on disk = 25827998687232 bytes ... done
+Writing 1140763016 bytes into ref_genome/star_index//SA_3 ; empty space on disk = 25826873970688 bytes ...Writing 1207203448 bytes into ref_genome/star_index//SA_10 ; empty space on disk = 25826044116992 bytes ... done
+ done
+Writing 1191021728 bytes into ref_genome/star_index//SA_11 ; empty space on disk = 25824526000128 bytes ... done
+Writing 1235290728 bytes into ref_genome/star_index//SA_8 ; empty space on disk = 25823334977536 bytes ... done
+Writing 1219898032 bytes into ref_genome/star_index//SA_4 ; empty space on disk = 25822099677184 bytes ... done
+Writing 1240891160 bytes into ref_genome/star_index//SA_12 ; empty space on disk = 25820879273984 bytes ... done
+Writing 1222484264 bytes into ref_genome/star_index//SA_13 ; empty space on disk = 25819638378496 bytes ... done
+Writing 1216069872 bytes into ref_genome/star_index//SA_14 ; empty space on disk = 25818415894528 bytes ... done
+Writing 1149061640 bytes into ref_genome/star_index//SA_15 ; empty space on disk = 25817199820800 bytes ... done
+Writing 1067737744 bytes into ref_genome/star_index//SA_17 ; empty space on disk = 25816050757632 bytes ... done
+Writing 1132610432 bytes into ref_genome/star_index//SA_21 ; empty space on disk = 25814983016448 bytes ... done
+Writing 1160234320 bytes into ref_genome/star_index//SA_16 ; empty space on disk = 25813850402816 bytes ...Writing 1145341088 bytes into ref_genome/star_index//SA_22 ; empty space on disk = 25813662318592 bytes ... done
+ done
+Writing 1210060576 bytes into ref_genome/star_index//SA_23 ; empty space on disk = 25811544821760 bytes ... done
+Writing 1169495032 bytes into ref_genome/star_index//SA_20 ; empty space on disk = 25810334748672 bytes ... done
+Writing 1198838544 bytes into ref_genome/star_index//SA_19 ; empty space on disk = 25809165230080 bytes ... done
+Writing 1177460152 bytes into ref_genome/star_index//SA_18 ; empty space on disk = 25807966388224 bytes ... done
+Writing 1052849392 bytes into ref_genome/star_index//SA_33 ; empty space on disk = 25806788902912 bytes ... done
+Writing 1242263168 bytes into ref_genome/star_index//SA_24 ; empty space on disk = 25805736050688 bytes ... done
+Writing 1078629760 bytes into ref_genome/star_index//SA_29 ; empty space on disk = 25804493783040 bytes ... done
+Writing 1187984944 bytes into ref_genome/star_index//SA_25 ; empty space on disk = 25803415150592 bytes ... done
+Writing 1171041968 bytes into ref_genome/star_index//SA_26 ; empty space on disk = 25802227159040 bytes ... done
+Writing 1158968504 bytes into ref_genome/star_index//SA_34 ; empty space on disk = 25801056116736 bytes ... done
+Writing 1127300792 bytes into ref_genome/star_index//SA_30 ; empty space on disk = 25799897145344 bytes ...Writing 1152647680 bytes into ref_genome/star_index//SA_35 ; empty space on disk = 25799180500992 bytes ... done
+ done
+Writing 1231917904 bytes into ref_genome/star_index//SA_27 ; empty space on disk = 25797617192960 bytes ...Writing 1161246952 bytes into ref_genome/star_index//SA_32 ; empty space on disk = 25796389638144 bytes ... done
+Writing 1187039736 bytes into ref_genome/star_index//SA_31 ; empty space on disk = 25795819163648 bytes ... done
+ done
+Writing 1250542568 bytes into ref_genome/star_index//SA_28 ; empty space on disk = 25794036981760 bytes ... done
+Writing 511415600 bytes into ref_genome/star_index//SA_36 ; empty space on disk = 25792786399232 bytes ... done
+Dec 04 02:23:07 ... loading chunks from disk, packing SA...
+Dec 04 02:24:05 ... finished generating suffix array
+Dec 04 02:24:05 ... generating Suffix Array index
+Dec 04 02:27:21 ... completed Suffix Array index
+WARNING: long repeat for junction # 163313 : chr5 112922393 112922883; left shift = 255; right shift = 69
+WARNING: long repeat for junction # 168170 : chr5 123328298 123329023; left shift = 255; right shift = 19
+WARNING: long repeat for junction # 185683 : chr6 48731569 48732130; left shift = 81; right shift = 255
+WARNING: long repeat for junction # 244765 : chr7 141361933 141364041; left shift = 255; right shift = 255
+WARNING: long repeat for junction # 401215 : chr13 36192501 36373186; left shift = 255; right shift = 29
+WARNING: long repeat for junction # 418355 : chr13 119631671 120070727; left shift = 36; right shift = 255
+WARNING: long repeat for junction # 451550 : chr15 75976552 75988902; left shift = 0; right shift = 255
+Dec 04 02:27:21   Finished preparing junctions
+Dec 04 02:27:21 ..... inserting junctions into the genome indices
+Dec 04 02:28:45   Finished SA search: number of new junctions=562665, old junctions=0
+Dec 04 02:30:19   Finished sorting SA indicesL nInd=335347902
+Genome size with junctions=2906593059  2738356224   168236835
+GstrandBit1=32   GstrandBit=32
+Dec 04 02:31:19   Finished inserting junction indices
+Dec 04 02:31:55   Finished SAi
+Dec 04 02:31:56 ..... finished inserting junctions into genome
+Dec 04 02:31:56 ... writing Genome to disk ...
+Writing 2906593059 bytes into ref_genome/star_index//Genome ; empty space on disk = 25834828554240 bytes ... done
+SA size in bytes: 23283939809
+Dec 04 02:31:58 ... writing Suffix Array to disk ...
+Writing 23283939809 bytes into ref_genome/star_index//SA ; empty space on disk = 25831921958912 bytes ... done
+Dec 04 02:32:16 ... writing SAindex to disk
+Writing 8 bytes into ref_genome/star_index//SAindex ; empty space on disk = 25808638009344 bytes ... done
+Writing 120 bytes into ref_genome/star_index//SAindex ; empty space on disk = 25808638009344 bytes ... done
+Writing 1565873491 bytes into ref_genome/star_index//SAindex ; empty space on disk = 25808638009344 bytes ... done
+Dec 04 02:32:18 ..... finished successfully
+DONE: Genome generation, EXITING
