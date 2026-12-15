@@ -1,0 +1,35 @@
+<Run accession="/p300/gsafileprocess/temp/CRA005193/CRR330340/" read_length="fixed" spot_count="23163129" base_count="6948938700" 
+base_count_bio="6948938700" spot_count_mates="23163129" base_count_bio_mates="6948938700" spot_count_bad="0" base_count_bio_bad="0" spot_count_filtered="0" 
+base_count_bio_filtered="0" cmp_base_count="6948938700">
+  <Size value="17069521934" units="bytes"/>
+  <Bases cs_native="false" count="6948938700">
+    <Base value="A" count="1779854272"/>
+    <Base value="C" count="1692285799"/>
+    <Base value="G" count="1713347218"/>
+    <Base value="T" count="1763062598"/>
+    <Base value="N" count="388813"/>
+  </Bases>
+  <GC-Content="49.01%"/>
+  <AlignInfo>
+  </AlignInfo>
+  <Statistics nreads="2" nspots="23163129">
+    <Read index="0" count="23163129" average="150" stdev="0"/>
+    <Read index="1" count="23163129" average="150" stdev="0"/>
+  </Statistics>
+  <QualityCount>
+<Quality value="2" count="388813"/>
+<Quality value="11" count="152327814"/>
+<Quality value="25" count="250410360"/>
+<Quality value="37" count="6545811713"/>
+  </QualityCount>
+  <Databases>
+    <Database>
+      <Table name="SEQUENCE">
+        <Statistics source="meta">
+          <Rows count="23163129"/>
+          <Elements count="6948938700"/>
+        </Statistics>
+      </Table>
+    </Database>
+  </Databases>
+</Run>
